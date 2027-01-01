@@ -41,6 +41,7 @@ class Calendar(unittest.TestCase):
         from scripts.build import dorsalchip
         race = dict(uid='test', nombre='14 Desafío La Capitana', provincia='MÁLAGA ',
                     poblacion='Rincon', fecha='2027-01-17T00:00:00', estadoInscripcion='abierta',
+                    inscripcionHasta='2027-01-07T23:55:00',
                     URL_CARRERA='https://www.dorsalchip.es/carrera/test.aspx')
         rows = [race, dict(race, nombre='Renovación Socios'), dict(race, provincia='Madrid'),
                 dict(race, nombre='Entradas Espectadores')]
@@ -50,6 +51,7 @@ class Calendar(unittest.TestCase):
         self.assertEqual(event['precision'], 'town')
         self.assertAlmostEqual(event['point'][0], 36.716, places=2)
         self.assertEqual(event['sport'], 'Trail')
+        self.assertEqual(event['links'][0]['closesAt'], '2027-01-07T23:55:00+01:00')
 
     def test_identity_conflict_and_unrelated_race(self):
         a = dict(source='FAA', title='I Carrera Popular de Prueba', town='Málaga',
@@ -64,6 +66,14 @@ class Calendar(unittest.TestCase):
         changed = dict(b, start='2027-01-18', end='2027-01-18', uid='f9fde300-e0f4-42b4-8875-a069d9dcde3e')
         merged, = collect([[a], [changed]])
         self.assertEqual(merged['alternate'], changed['start'])
+
+    def test_registration_times(self):
+        from scripts.build import registration_time
+        self.assertEqual(registration_time('2027-01-07T23:55:00'), '2027-01-07T23:55:00+01:00')
+        self.assertEqual(registration_time('2027-06-07T12:00:00Z'), '2027-06-07T14:00:00+02:00')
+        self.assertEqual(registration_time('2027-06-07', closing=True),
+                         '2027-06-07T23:59:59.999000+02:00')
+        self.assertEqual(registration_time(None), '')
 
     def test_verified_venue(self):
         race = dict(source='FAA', title='La Cal y el Olivo', province='Sevilla',

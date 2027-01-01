@@ -46,15 +46,29 @@ function mentions(title, filters) {
   );
 }
 
+export function registrationStatus(event, now = Date.now()) {
+  const link = event.links?.find((item) => item.source === "Dorsalchip");
+  if (!link || event.status === "Inscripciones cerradas") return event.status;
+  // Older snapshots stored only the inclusive final calendar day.
+  if (now >= Date.parse(link.closesAt) ||
+      (!link.closesAt && link.deadline && day(now) > link.deadline))
+    return "Inscripciones cerradas";
+  if (event.status === "Próximamente" && now >= Date.parse(link.opensAt))
+    return "Inscripciones abiertas";
+  return event.status;
+}
+
 export function search(
   events,
   origin,
   filters,
   range = period(filters.period, filters.from, filters.to),
+  now = Date.now(),
 ) {
   const [start, end] = range;
   const limit = parseInt(filters.radius);
   return events
+    .map((e) => ({ ...e, status: registrationStatus(e, now) }))
     .filter(
       (e) =>
         (!end || end >= start) &&

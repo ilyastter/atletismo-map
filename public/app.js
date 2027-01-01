@@ -1,4 +1,4 @@
-import { clean, period, search } from "./search.js?v=3";
+import { clean, day, period, search, registrationStatus } from "./search.js?v=4";
 const $ = (id) => document.getElementById(id);
 const paths = {
   info: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 11v6 M12 7v.2",
@@ -183,13 +183,17 @@ function card(e, popup) {
       );
     })
     .join("");
-  const deadline = e.links.find((link) => link.deadline)?.deadline;
+  const registration = e.links.find((link) => link.source === "Dorsalchip");
+  const deadline = registration?.closesAt || registration?.deadline;
   const details =
     popup && e.status
       ? "<small>" +
         esc(e.status) +
         (deadline && e.status === "Inscripciones abiertas"
-          ? " · Cierre: " + format(deadline, { day: "numeric", month: "short" })
+          ? " · Cierre: " + new Date(deadline).toLocaleString("es-ES", {
+              timeZone: "Europe/Madrid", day: "numeric", month: "short",
+              ...(registration.closesAt && { hour: "2-digit", minute: "2-digit" }),
+            })
           : "") +
         "</small>"
       : "";
@@ -244,8 +248,9 @@ function card(e, popup) {
     "</div>"
   );
 }
+let activePopup;
 function showPopup(items) {
-  L.popup({
+  const popup = L.popup({
     maxWidth: Math.min(270, map.getSize().x - 64),
     minWidth: 190,
     autoPanPaddingTopLeft: [10, 15],
@@ -254,8 +259,10 @@ function showPopup(items) {
     .setLatLng(items[0].point)
     .setContent(items.map((e) => card(e, true)).join(""))
     .openOn(map);
+  activePopup = items;
+  popup.once("remove", () => { activePopup = null; });
 }
-function render() {
+function render(keepView = false) {
   const filters = Object.fromEntries(fields.map((k) => [k, $(k).value]));
   filters.open = $("open").checked;
   const active = [...$("more").querySelectorAll("input,select")].filter((el) =>
@@ -349,7 +356,7 @@ function render() {
       interactive: false,
     }).addTo(overlay);
   }
-  fit();
+  if (keepView !== true) fit();
 }
 function advanced(show) {
   $("more").hidden = !show;
@@ -491,7 +498,8 @@ try {
   ]);
   events = snapshot.events;
   $("updated").textContent =
-    "Actualizado el " + new Date(snapshot.updated).toLocaleDateString("es-ES");
+    "Actualización semanal · Última consulta: " +
+    new Date(snapshot.updated).toLocaleDateString("es-ES", { timeZone: "Europe/Madrid" });
   places = index.map(([code, town, province, lat, lng]) => {
     const label =
       code +
@@ -536,6 +544,25 @@ try {
   $("place").value = origin?.label || "";
   if (!origin) $("radius").value = "";
   render();
+  // Recheck local deadlines without polling either provider.
+  const signature = (now) =>
+    JSON.stringify([day(now), ...events.map((e) => registrationStatus(e, now))]);
+  let previous = signature(Date.now());
+  function checkTime() {
+    const current = signature(Date.now());
+    if (previous === current) return;
+    previous = current;
+    const selected = activePopup?.map((e) => e.url);
+    render(true);
+    if (selected) {
+      const remaining = shown.filter((e) => selected.includes(e.url));
+      if (remaining.length) showPopup(remaining);
+    }
+  }
+  setInterval(checkTime, 30000);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) checkTime();
+  });
   if ($("query").value && shown.length === 1 && shown[0].point) {
     showPopup(shown);
   }

@@ -9,6 +9,7 @@ import unicodedata
 import urllib.request
 from urllib.parse import urlsplit
 import zipfile
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -127,6 +128,20 @@ def discipline(title):
     return 'Otros'
 
 
+MADRID = ZoneInfo('Europe/Madrid')
+
+
+def registration_time(value, closing=False):
+    if not value:
+        return ''
+    instant = dt.datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if len(value) == 10 and closing:
+        instant = instant.replace(hour=23, minute=59, second=59, microsecond=999000)
+    if instant.tzinfo is None:
+        instant = instant.replace(tzinfo=MADRID)
+    return instant.astimezone(MADRID).isoformat()
+
+
 def dorsalchip(rows):
     for row in rows:
         province = PROVINCE_NAMES.get(key(row['provincia'] or ''))
@@ -140,7 +155,8 @@ def dorsalchip(rows):
         yield dict(source='Dorsalchip', uid=row['uid'], title=title, url=row['URL_CARRERA'],
                    start=start, end=start, town=(row['poblacion'] or '').strip(), province=province,
                    sport=discipline(title), level='', status=status,
-                   deadline=(row.get('inscripcionHasta') or '')[:10])
+                   opensAt=registration_time(row.get('inscripcionDesde')),
+                   closesAt=registration_time(row.get('inscripcionHasta'), closing=True))
 
 
 def slug(event):
@@ -185,7 +201,7 @@ def same_race(a, b):
 
 
 def link(event):
-    return {k: event[k] for k in ('source', 'url', 'start', 'deadline', 'status', 'title') if k in event}
+    return {k: event[k] for k in ('source', 'url', 'start', 'opensAt', 'closesAt', 'status', 'title') if k in event}
 
 
 def collect(sources):
@@ -242,7 +258,7 @@ def main():
     located = sum(bool(e['point']) for e in events)
     if located < len(events)*.5:
         raise ValueError('Insufficient locations')
-    snapshot = {'updated': dt.datetime.now(dt.timezone.utc).isoformat(), 'events': events}
+    snapshot = {'schema': 2, 'updated': dt.datetime.now(dt.timezone.utc).isoformat(), 'events': events}
     output.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1) + '\n')
     print(len(official), 'FAA,', len(extra), 'Dorsalchip,', len(events), 'unique,', located, 'located')
     print('Unresolved:', sorted({e['town'] for e in events if not e['point']}))
