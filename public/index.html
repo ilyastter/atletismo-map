@@ -6,7 +6,7 @@
   <link rel="icon" href="logo.svg" />
   <link rel="stylesheet" href="vendor/leaflet.css" />
   <link rel="stylesheet" href="vendor/MarkerCluster.css" />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
   <header>
     <img src="logo.svg" alt="" width="37" /><b>Atletismo<span>Map</span></b
     ><small>Andalucía</small>
@@ -123,19 +123,36 @@
               </select></label
             >
           </div>
+          <div class="row">
+            <label
+              ><select id="provider" aria-label="Fuente">
+                <option value="">Todas las fuentes</option>
+                <option>FAA</option>
+                <option>Dorsalchip</option>
+              </select></label
+            >
+            <label
+              ><select id="precision" aria-label="Ubicación">
+                <option value="">Ubicación</option>
+                <option value="venue">Recinto confirmado</option>
+                <option value="town">Localidad aprox.</option>
+                <option value="pending">Sin ubicar</option>
+              </select></label
+            >
+          </div>
           <small
             >Distancia y categoría buscan menciones en el título. Confirma los
             requisitos en la web de la prueba.</small
           >
           <label class="check"
             ><input type="checkbox" id="open" /> Solo inscripciones abiertas
-            según la FAA</label
+            según las fuentes</label
           >
         </div>
       </section>
       <div id="context">
         <span id="range" aria-live="polite"></span>
-        <button id="source" aria-haspopup="dialog">Datos de la FAA ⓘ</button>
+        <button id="source" aria-haspopup="dialog">Fuentes y datos ⓘ</button>
       </div>
       <div id="summary">
         <strong aria-live="polite" id="count">Cargando…</strong
@@ -150,7 +167,10 @@
         aria-label="Ajustar mapa"
         title="Ajustar mapa"
       ></button>
-      <div id="legend"><i></i>Una prueba <b>3</b> Varias pruebas</div>
+      <div id="legend">
+        <i class="confirmed"></i>Recinto confirmado <i></i>Localidad aprox.
+        <b>3</b> Varias pruebas
+      </div>
     </div>
     <button id="switch" data-icon="list">Ver lista</button>
   </main>
@@ -158,14 +178,21 @@
     <h2>Atletismo Map</h2>
     <p>
       Este mapa independiente facilita la búsqueda de competiciones por
-      ubicación. Solo incluye pruebas publicadas en el
+      ubicación. Combina el
       <a
         href="https://atletismofaa.es/campeonatos"
         target="_blank"
         rel="noopener"
         >calendario de la Federación Andaluza de Atletismo (FAA)</a
-      >. Si faltan datos o la ubicación es imprecisa, algunas pruebas pueden no
-      aparecer en el mapa.
+      >
+      y una selección de
+      <a
+        href="https://www.dorsalchip.es/proximoseventos.aspx"
+        target="_blank"
+        rel="noopener"
+        >Dorsalchip</a
+      >. Puede haber omisiones, cambios o discrepancias. La disciplina de las
+      pruebas exclusivas de Dorsalchip se estima a partir del título.
     </p>
     <p>
       El mapa no sustituye al calendario oficial y no permite inscribirse.
@@ -174,12 +201,20 @@
     </p>
     <p id="updated"></p>
     <p>
-      Las ubicaciones son aproximadas. El radio se mide en línea recta desde la
-      localidad, el código postal o tu ubicación. Las pruebas sin coordenadas
-      solo aparecen en la lista sin radio.
+      El rombo verde indica el recinto confirmado, no la línea exacta de salida.
+      El círculo naranja indica el centro aproximado de la localidad. Los
+      números agrupan varias pruebas. Si las fechas difieren, mostramos primero
+      la de la FAA y la prueba aparece al buscar cualquiera de las dos fechas.
+      El radio se mide en línea recta desde la localidad, el código postal o tu
+      ubicación. Las pruebas sin coordenadas solo aparecen en la lista sin
+      radio.
     </p>
     <p>
-      Localidades y códigos postales adaptados de
+      Centros municipales del
+      <a
+        href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/sima/"
+        >IECA · SIMA</a
+      >. Localidades y códigos postales adaptados de
       <a href="https://www.geonames.org/">GeoNames</a> (<a
         href="https://creativecommons.org/licenses/by/4.0/"
         >CC BY 4.0</a
@@ -191,5 +226,5 @@
   <div id="toast" role="status" hidden></div>
   <script src="vendor/leaflet.js"></script>
   <script src="vendor/leaflet.markercluster.js"></script>
-  <script type="module" src="app.js?v=2"></script>
+  <script type="module" src="app.js?v=3"></script>
 </html>

@@ -1,4 +1,4 @@
-import { clean, period, search } from "./search.js?v=2";
+import { clean, period, search } from "./search.js?v=3";
 const $ = (id) => document.getElementById(id);
 const paths = {
   info: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 11v6 M12 7v.2",
@@ -50,9 +50,9 @@ L.control
   .addTo(map);
 L.DomEvent.disableClickPropagation($("fit"));
 new ResizeObserver(() => map.invalidateSize()).observe($("map"));
-const badge = (n) =>
+const badge = (n, confirmed = false) =>
   L.divIcon({
-    className: n === 1 ? "pin" : "group",
+    className: n === 1 ? (confirmed ? "pin confirmed" : "pin") : "group",
     html: n === 1 ? "" : String(n),
     iconSize: n === 1 ? [21, 21] : [36, 36],
   });
@@ -72,6 +72,8 @@ let events = [],
   gpsRequest = 0;
 const fields = [
   "sport",
+  "provider",
+  "precision",
   "period",
   "radius",
   "province",
@@ -160,6 +162,40 @@ function card(e, popup) {
   const distance = isFinite(e.distance)
     ? " · " + (e.distance < 1 ? "&lt;1" : "≈" + Math.round(e.distance)) + " km"
     : "";
+  const accuracy = {
+    venue: "Recinto confirmado",
+    town: "Localidad aprox.",
+    pending: "Sin ubicar",
+  }[e.precision];
+  const links = e.links
+    .map((link) => {
+      const when = e.alternate
+        ? " · " + format(link.start, { day: "numeric", month: "short" })
+        : "";
+      return (
+        '<a href="' +
+        esc(link.url) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        esc(link.source) +
+        when +
+        icon("link") +
+        "</a>"
+      );
+    })
+    .join("");
+  const deadline = e.links.find((link) => link.deadline)?.deadline;
+  const details =
+    popup && e.status
+      ? "<small>" +
+        esc(e.status) +
+        (deadline && e.status === "Inscripciones abiertas"
+          ? " · Cierre: " + format(deadline, { day: "numeric", month: "short" })
+          : "") +
+        "</small>"
+      : "";
+  const warning = e.alternate
+    ? '<div class="conflict">Fechas distintas · confirma antes de ir</div>'
+    : "";
   const body =
     "<h3>" +
     esc(e.title) +
@@ -167,7 +203,12 @@ function card(e, popup) {
     icon("pin") +
     esc(city) +
     distance +
-    (!e.point ? " · Sin coordenadas" : "") +
+    "</div>" +
+    '<div class="accuracy ' +
+    e.precision +
+    '">' +
+    accuracy +
+    (e.venue ? " · " + esc(e.venue) : "") +
     "</div>" +
     '<div class="tags"><b data-type="' +
     esc(e.sport) +
@@ -175,41 +216,29 @@ function card(e, popup) {
     esc(e.sport) +
     "</b>" +
     esc(e.level) +
+    "</div>" +
+    details +
+    warning +
+    '<div class="sources">' +
+    links +
     "</div>";
-  const link =
-    '<a href="' +
-    esc(e.url) +
-    '" target="_blank" rel="noopener noreferrer" aria-label="Ver prueba en ' +
-    esc(e.source) +
-    '">';
   if (popup)
     return (
-      '<div class="popup"><small>' +
-      date +
-      " · Ubicación aproximada</small>" +
+      '<div class="popup">' +
+      (e.alternate ? "" : "<small>" + date + "</small>") +
       body +
-      "<small>" +
-      esc(e.status) +
-      "</small>" +
-      link +
-      "Ver en " +
-      esc(e.source) +
-      icon("link") +
-      "</a></div>"
+      "</div>"
     );
   return (
     '<time datetime="' +
-    e.start +
+    e.displayDate +
     '"><b>' +
-    e.start.slice(-2) +
+    e.displayDate.slice(-2) +
     "</b>" +
-    format(e.start, { month: "short" }) +
+    format(e.displayDate, { month: "short" }) +
     "</time><div>" +
     body +
-    "</div>" +
-    link +
-    icon("link") +
-    "</a>"
+    "</div>"
   );
 }
 function showPopup(items) {
@@ -272,9 +301,12 @@ function render() {
     $("results").append(el);
   }
   if (!byPoint.size) {
-    const msg = shown.length
-      ? "Sin coordenadas. Consulta la lista."
-      : "No hay pruebas. Cambia las fechas o amplía la zona.";
+    const msg =
+      filters.precision === "pending" && filters.radius
+        ? "Quita el radio para ver las pruebas sin ubicar."
+        : shown.length
+          ? "Sin coordenadas. Consulta la lista."
+          : "No hay pruebas. Cambia las fechas o amplía la zona.";
     $("results").insertAdjacentHTML(
       "afterbegin",
       '<div class="empty">' + msg + "</div>",
@@ -284,7 +316,7 @@ function render() {
   const markers = [];
   for (const items of byPoint.values()) {
     const marker = L.marker(items[0].point, {
-      icon: badge(items.length),
+      icon: badge(items.length, items[0].precision === "venue"),
       title: items[0].town + " · " + items.length,
     });
     marker.total = items.length;
@@ -319,6 +351,11 @@ $("advanced").onclick = () => advanced($("more").hidden);
 function matchPlace(value) {
   const q = clean(value);
   if (!q) return;
+  const municipal = places.filter(
+    (p) =>
+      p.variants && (p.name === q || p.key === q || p.variants.includes(q)),
+  );
+  if (municipal.length === 1) return municipal[0];
   const matches = places.filter(
     (p) => p.key === q || p.code === q || p.name === q,
   );
@@ -374,12 +411,21 @@ $("place").oninput = () => {
     render();
   }
   const options = places
-    .filter((p) => p.code.startsWith(q) || p.name.startsWith(q))
+    .filter(
+      (p) =>
+        p.code.startsWith(q) ||
+        p.name.startsWith(q) ||
+        p.variants?.some((v) => v.startsWith(q)),
+    )
     .slice(0, 12);
   $("suggestions").replaceChildren(
     ...options.map((p) => new Option(p.label, p.label)),
   );
-  if (places.some((p) => p.key === q) || /^\d{5}$/.test(q)) submit();
+  if (
+    places.some((p) => p.key === q && p.label === $("place").value) ||
+    /^\d{5}$/.test(q)
+  )
+    submit();
 };
 $("gps").onclick = () => {
   const request = ++gpsRequest;
@@ -429,9 +475,11 @@ async function load(file) {
   return r.json();
 }
 try {
-  const [snapshot, index] = await Promise.all([
+  const [snapshot, index, centres, aliases] = await Promise.all([
     load("events.json"),
     load("places.json"),
+    load("sima.json"),
+    load("aliases.json"),
   ]);
   events = snapshot.events;
   $("updated").textContent =
@@ -450,6 +498,23 @@ try {
       point: [lat, lng],
     };
   });
+  const towns = Object.values(centres).map(([town, province, lat, lng]) => {
+    const label = town === province ? town : town + ", " + province;
+    const name = clean(town);
+    const variants = Object.entries(aliases[province] || {})
+      .filter(([, target]) => clean(target) === name)
+      .map(([alias]) => clean(alias));
+    return {
+      code: "",
+      name,
+      province,
+      label,
+      key: clean(label),
+      point: [lat, lng],
+      variants,
+    };
+  });
+  places.unshift(...towns);
   for (const k of ["sport", "province", "level"]) {
     const values = [...new Set(events.map((e) => e[k]).filter(Boolean))].sort();
     $(k).append(...values.map((v) => new Option(v, v)));
@@ -458,9 +523,15 @@ try {
   for (const k of fields) $(k).value = params.get(k) || "";
   $("open").checked = params.has("open");
   advanced(
-    ["province", "level", "distance", "category", "query"].some(
-      (k) => $(k).value,
-    ) || $("open").checked,
+    [
+      "province",
+      "level",
+      "distance",
+      "category",
+      "query",
+      "provider",
+      "precision",
+    ].some((k) => $(k).value) || $("open").checked,
   );
   origin = matchPlace(params.get("place") || "") || null;
   $("place").value = origin?.label || "";

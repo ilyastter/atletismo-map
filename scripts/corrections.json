@@ -1,0 +1,21 @@
+{
+  "venues": {
+    "43-media-maraton-la-cal-y-el-olivo-2027": {
+      "town": "Arahal",
+      "venue": "Recinto Ferial de Arahal",
+      "point": [37.26211, -5.53589],
+      "evidence": ["https://faa-media.s3.eu-south-2.amazonaws.com/calolivo27.18851.pdf", "https://www.openstreetmap.org/way/743140412"]
+    },
+    "viii-trail-arenas-bentomiz-xtreme-ruta-del-mudejar-2027-2027": {
+      "town": "Arenas",
+      "venue": "Colegio Valle Inclán",
+      "point": [36.815564, -4.042609],
+      "evidence": ["https://atletismovelez.es/viii-trail-arenas-bentomiz-xtreme-ruta-del-mudejar-2027/", "https://www.ceipvalleinclanarenas.com/el-centro"]
+    }
+  },
+  "matches": {
+    "d9ba0470-23bd-4a7b-8431-165a3f790bd6": "xxxiv-carrera-popular-ruta-de-carlos-iii-ciudad-del-sol-2027",
+    "f9fde300-e0f4-42b4-8875-a069d9dcde3e": "i-carrera-nocturna-san-anton-de-churriana-2027",
+    "0d049738-afa8-49b5-8076-61d7688af47e": "ix-trail-cartama-homenaje-a-francisco-contreras-superpaco-sierra-de-los-espartales-2027"
+  }
+}

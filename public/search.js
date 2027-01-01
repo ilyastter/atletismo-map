@@ -58,23 +58,35 @@ export function search(
     .filter(
       (e) =>
         (!end || end >= start) &&
-        mentions(e.title, filters) &&
-        e.end >= start &&
-        (!end || e.start <= end) &&
+        (!filters.provider ||
+          e.links.some((link) => link.source === filters.provider)) &&
+        (!filters.precision || e.precision === filters.precision) &&
+        (e.links || [e]).some(
+          (link) =>
+            mentions(link.title, filters) &&
+            clean(link.title).includes(clean(filters.query || "")),
+        ) &&
+        ((e.end >= start && (!end || e.start <= end)) ||
+          (e.alternate &&
+            e.alternate >= start &&
+            (!end || e.alternate <= end))) &&
         ["sport", "province", "level"].every(
           (k) => !filters[k] || filters[k] === e[k],
         ) &&
-        (!filters.open || e.status === "Inscripciones abiertas") &&
-        clean(e.title).includes(clean(filters.query || "")),
+        (!filters.open || e.status === "Inscripciones abiertas"),
     )
     .map((e) => ({
+      displayDate:
+        e.alternate && (e.end < start || (end && e.start > end))
+          ? e.alternate
+          : e.start,
       ...e,
       distance: origin && e.point ? km(origin, e.point) : Infinity,
     }))
     .filter((e) => !limit || e.distance <= limit)
     .sort(
       (a, b) =>
-        a.start.localeCompare(b.start) ||
+        a.displayDate.localeCompare(b.displayDate) ||
         a.distance - b.distance ||
         a.title.localeCompare(b.title, "es"),
     );

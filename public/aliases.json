@@ -1,0 +1,18 @@
+{
+  "Málaga": {
+    "Arenas de Vélez": "Arenas",
+    "Rincón": "Rincón de la Victoria",
+    "Rincón de la Vª": "Rincón de la Victoria",
+    "Vélez": "Vélez-Málaga",
+    "Vélez Málaga": "Vélez-Málaga",
+    "Alhaurín de la T.": "Alhaurín de la Torre"
+  },
+  "Cádiz": {
+    "Jerez": "Jerez de la Frontera",
+    "Chiclana": "Chiclana de la Frontera",
+    "El Puerto": "El Puerto de Santa María"
+  },
+  "Córdoba": {"Castildecampo": "Castil de Campos"},
+  "Granada": {"Moraleda": "Moraleda de Zafayona"},
+  "Sevilla": {"Morón": "Morón de la Frontera"}
+}
