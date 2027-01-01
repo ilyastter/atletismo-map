@@ -1,0 +1,2720 @@
+{
+ "updated": "2027-01-01T18:13:36.517215+00:00",
+ "events": [
+  {
+   "source": "FAA",
+   "title": "IV Carrera Popular de Villanueva de los Castillejos",
+   "url": "https://atletismofaa.es/campeonatos/iv-carrera-popular-de-villanueva-de-los-castillejos-2027",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "town": "Villanueva de los Castillejos",
+   "province": "Huelva",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones cerradas",
+   "point": [
+    37.4994,
+    -7.2912
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "47 Maratón del Pavo de Espera",
+   "url": "https://atletismofaa.es/campeonatos/47-maraton-del-pavo-de-espera-2027",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "town": "Espera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.872,
+    -5.8054
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Control Extraordinario Criterium de Lanzamientos Ciudad de Motril",
+   "url": "https://atletismofaa.es/campeonatos/control-extraordinario-criterium-de-lanzamientos-ciudad-de-motril-2027",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "town": "Motril",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.7491,
+    -3.5176
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo FAA Short Track",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-faa-short-track-2027",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXVIII Carrera Nocturna \"San Antonio Abad\" de Trigueros",
+   "url": "https://atletismofaa.es/campeonatos/xxviii-carrera-nocturna-san-antonio-abad-2027",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "town": "Trigueros",
+   "province": "Huelva",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.3831,
+    -6.8349
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Individual Campo a Través, Clubes Master y Relevos Mixtos",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-individual-campo-a-traves-clubes-master-y-relevos-mixtos-2027",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "town": "Villanueva de Córdoba",
+   "province": "Córdoba",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    38.3228,
+    -4.6287
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "44 Carrera Urbana Internacional Noche de San Antón",
+   "url": "https://atletismofaa.es/campeonatos/xliv-carrera-urbana-internacional-noche-de-san-anton-2027",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "town": "Jaén",
+   "province": "Jaén",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.7692,
+    -3.7903
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Sub23 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-sub23-short-track-2027",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Circuito Diputación de Sevilla de Campo a través 2026/27 - SEDE ALCALÁ DE GUADAIRA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-diputacion-de-sevilla-de-campo-a-traves-2026-27-sede-alcala-de-guadaira-2027",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "town": "Alcalá de Guadaira",
+   "province": "Sevilla",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3379,
+    -5.8395
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Cádiz",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-cadiz-2027",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "town": "Cádiz",
+   "province": "Cádiz",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.5298,
+    -6.2947
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Huelva",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-huelva-2027",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "town": "Huelva",
+   "province": "Huelva",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.262249999999995,
+    -6.94445
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-malaga-2027",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Córdoba",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-cordoba-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Córdoba",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.8916,
+    -4.7727
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-sevilla-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo FAA Short Track",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-faa-short-track-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VI Carrera Solidaria Hermandad Cristo Rey y María Santísima Estrella",
+   "url": "https://atletismofaa.es/campeonatos/vi-carrera-solidaria-hermandad-cristo-rey-y-maria-santisima-estrella-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "San Fernando",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.4637,
+    -6.2007
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XV Trail Alicún",
+   "url": "https://atletismofaa.es/campeonatos/xv-trail-alicun-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Alicún",
+   "province": "Almería",
+   "sport": "Trail",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.9658,
+    -2.6021
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE BAZA",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-baza-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Baza",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.4878,
+    -2.7742
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXXIV Carrera Popular Ruta de Carlos III Ciudad del Sol",
+   "url": "https://atletismofaa.es/campeonatos/xxxiv-carrera-popular-ruta-de-carlos-iii-ciudad-del-sol-2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Écija",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.5422,
+    -5.0826
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Antequera Indoor Match",
+   "url": "https://atletismofaa.es/campeonatos/antequera-indoor-match-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Pruebas Combinadas Short Track Sub16 a Senior",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-pruebas-combinadas-short-track-sub16-a-senior-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Carrera Nocturna San Antón de Churriana",
+   "url": "https://atletismofaa.es/campeonatos/i-carrera-nocturna-san-anton-de-churriana-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Almería",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-almeria-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "Almería",
+   "province": "Almería",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.8381,
+    -2.4597
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Granada",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-granada-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "Motril",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.7491,
+    -3.5176
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Huelva",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-huelva-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "Huelva",
+   "province": "Huelva",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.262249999999995,
+    -6.94445
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VI Carrera Popular San Sebastián LaHiguera",
+   "url": "https://atletismofaa.es/campeonatos/vi-carrera-popular-san-sebastian-lahiguera-2027",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "LaHiguera",
+   "province": "Jaén",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.9709,
+    -3.9911
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía de Marcha en Ruta",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-de-marcha-en-ruta-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Guadix",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.2986,
+    -3.1368
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera contra el Cáncer 2027 Málaga",
+   "url": "https://atletismofaa.es/campeonatos/carrera-contra-el-cancer-2027-malaga-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Carrera Popular Sanse Run Frigiliana 2027",
+   "url": "https://atletismofaa.es/campeonatos/i-carrera-popular-sanse-run-frigiliana-2027-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "FRIGILIANA",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.7897,
+    -3.896
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo Jaén",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-jaen-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Jaén",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.7692,
+    -3.7903
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-sevilla-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IX Carrera El Pilar-Marianistas",
+   "url": "https://atletismofaa.es/campeonatos/ix-carrera-marianistas-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Jerez de la Frontera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo FAA Short Track",
+   "url": "https://atletismofaa.es/campeonatos/control-federativo-faa-carreras-short-track-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE FREILA",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-freila-2027",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "town": "Freila",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.5285,
+    -2.9081
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-LA RINCONADA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-la-rinconada-2027",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "town": "La Rinconada",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.4873,
+    -5.9814
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Máster Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-master-short-track-2027",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "37º Media Maratón Villa de Puente Genil",
+   "url": "https://atletismofaa.es/campeonatos/37-media-maraton-villa-de-puente-genil-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Puente Genil",
+   "province": "Córdoba",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.3897,
+    -4.7686
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "43ª Media Maratón La Cal y El Olivo",
+   "url": "https://atletismofaa.es/campeonatos/43-media-maraton-la-cal-y-el-olivo-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Arahal-Morón de la Frontera",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Sub16 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-sub16-short-track-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Carrera Salesiana Granada",
+   "url": "https://atletismofaa.es/campeonatos/i-carrera-salesiana-granada-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Granada",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.178,
+    -3.603
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VII Control Federativo FAA Short Track",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-faa-short-track-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XI Campo a Través Villa de Torrox",
+   "url": "https://atletismofaa.es/campeonatos/xi-campo-a-traves-villa-de-torrox-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Torrox",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.7593,
+    -3.9525
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XIV Carrera Popular Ruta de los Secaderos",
+   "url": "https://atletismofaa.es/campeonatos/xiv-carrera-popular-ruta-de-los-secaderos-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Cúllar Vega",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.1536,
+    -3.6707
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE LAS GABIAS",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-las-gabias-2027",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "town": "Las Gabias",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.136,
+    -3.6669
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Absoluto Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-absoluto-short-track-2027",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Cádiz",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-cadiz-2027",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "town": "Cádiz",
+   "province": "Cádiz",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.5298,
+    -6.2947
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Córdoba",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-cordoba-2027",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "town": "Córdoba",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.8916,
+    -4.7727
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Huelva",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-huelva-2027",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "town": "Huelva",
+   "province": "Huelva",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.262249999999995,
+    -6.94445
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España de Campo a Través Máster Individual y por Clubes",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-de-campo-a-traves-master-individual-y-por-clubes-2027",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "town": "Villamanrique de la Condesa",
+   "province": "Sevilla",
+   "sport": "Campo a través",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.2448,
+    -6.3066
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-malaga-2027",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XIII Carrera Don Bosco *",
+   "url": "https://atletismofaa.es/campeonatos/xiii-carrera-don-bosco-2027",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "town": "Jerez de la Frontera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE QUENTAR",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-quentar-2027",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "town": "Quentar",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.1925,
+    -3.4665
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España Sub16 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-sub16-short-track-2027",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE MORALEDA",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-moraleda-2027",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "town": "Moraleda de Zafayona",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.1672,
+    -3.965
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Carrera Benéfica Don Bosco",
+   "url": "https://atletismofaa.es/campeonatos/ii-carrera-benefica-don-bosco-2027",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Granada",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-granada-2027",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "town": "Granada",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.178,
+    -3.603
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-sevilla-2027",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Purullena Carnival Race 2027",
+   "url": "https://atletismofaa.es/campeonatos/iii-purullena-carnival-race-2027",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "town": "Purullena",
+   "province": "Granada",
+   "sport": "Trail",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.3169,
+    -3.1883
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España Absoluto Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-absoluto-short-track-2027",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "5K Breakfast Run - Zurich Maratón de Sevilla 2027",
+   "url": "https://atletismofaa.es/campeonatos/5k-breakfast-run-zurich-maraton-de-sevilla-2027",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Almería",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-almeria-2027",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "town": "Almería",
+   "province": "Almería",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.8381,
+    -2.4597
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "48º MiniMaratón Peña El Bastón-Memorial Rafael Fuentes",
+   "url": "https://atletismofaa.es/campeonatos/48-minimaraton-pena-el-baston-memorial-rafael-fuentes-2027",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Carrera Popular Benahadux",
+   "url": "https://atletismofaa.es/campeonatos/ii-carrera-popular-benahadux-2027",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "town": "Benahadux",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.926,
+    -2.46
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VIII Trail Arenas Bentomiz Xtreme \"Ruta del Mudéjar 2027\" *",
+   "url": "https://atletismofaa.es/campeonatos/viii-trail-arenas-bentomiz-xtreme-ruta-del-mudejar-2027-2027",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "town": "Arenas",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "XI Cross Pantado Víboras de Martos",
+   "url": "https://atletismofaa.es/campeonatos/xi-cross-pantado-viboras-de-martos-2027",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "town": "Martos",
+   "province": "Jaén",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.7195,
+    -3.9688
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Zurich Maratón Sevilla 2027",
+   "url": "https://atletismofaa.es/campeonatos/zurich-maraton-sevilla-2027",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-CARMONA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-carmona-2027",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "town": "Carmona",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.4706,
+    -5.6474
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Sub18 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-sub18-short-track-2027",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control Federativo Jaén",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-federativo-jaen-2027",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "town": "Jaén",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.7692,
+    -3.7903
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Cádiz",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-cadiz-2027",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "town": "Cádiz",
+   "province": "Cádiz",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    36.5298,
+    -6.2947
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE GUADIX",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-guadix-2027",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "town": "Guadix",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.2986,
+    -3.1368
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VIII Control Federativo FAA Short Track",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-faa-short-track-2027",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "X Carrera Urbana de Torre del Mar *",
+   "url": "https://atletismofaa.es/campeonatos/x-carrera-urbana-de-torre-del-mar-2027",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "town": "Torre del Mar",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Provincial",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.742,
+    -4.0929
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Sub20 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-sub20-short-track-2027",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Córdoba",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-cordoba-2027",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "town": "",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-sevilla-2027",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "town": "Carmona",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.4706,
+    -5.6474
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XLI Carrera Popular de Guadalcacín",
+   "url": "https://atletismofaa.es/campeonatos/xli-carrera-popular-de-guadalcacin-2027",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "town": "Guadalcacín",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "28 Media Maratón Álora-Valle del Sol y XXXII Carrera Urbana Ciudad de Álora",
+   "url": "https://atletismofaa.es/campeonatos/28-media-maraton-alora-valle-del-sol-y-xxxii-carrera-urbana-ciudad-de-alora-2027",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "town": "Álora",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.8236,
+    -4.7058
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "TotalEnergies Medio Maratón Ciudad de Málaga 2027",
+   "url": "https://atletismofaa.es/campeonatos/totalenergies-medio-maraton-ciudad-de-malaga-2027",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XIII Carrera Solidaria Del Ave María",
+   "url": "https://atletismofaa.es/campeonatos/xiii-carrera-solidaria-del-ave-maria-2027",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "town": "Granada",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.178,
+    -3.603
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE ALHENDÍN",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-alhendin-2027",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "town": "Alhendín",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.1088,
+    -3.6456
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-SEVILLA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-sevilla-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Máster Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-master-short-track-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía de Trail sub12, sub14 y sub16 (individual y clubes)",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-de-trail-sub12-sub14-y-sub16-individual-y-clubes-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "Cártama",
+   "province": "Málaga",
+   "sport": "Trail",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7107,
+    -4.633
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Jaén",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-jaen-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-malaga-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Cádiz",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-cadiz-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "",
+   "province": "Cádiz",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IX Trail Cártama-Homenaje a Francisco Contreras \"Superpaco\"-Sierra de los Espartales *",
+   "url": "https://atletismofaa.es/campeonatos/ix-trail-cartama-homenaje-a-francisco-contreras-superpaco-sierra-de-los-espartales-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "town": "Cártama",
+   "province": "Málaga",
+   "sport": "Trail",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.7107,
+    -4.633
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXX Circuito Campo a Través Diputación de Granada-SEDE ÍLLORA",
+   "url": "https://atletismofaa.es/campeonatos/xxx-circuito-campo-a-traves-diputacion-de-granada-sede-illora-2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "town": "Íllora",
+   "province": "Granada",
+   "sport": "Campo a través",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    37.2877,
+    -3.8811
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular Turre 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-turre-2027-2027",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "town": "Turre",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.1523,
+    -1.8948
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Triana-Los Remedios Torre Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/carrera-triana-los-remedios-torre-sevilla-2027",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Desafío Torrox 10K",
+   "url": "https://atletismofaa.es/campeonatos/desafio-torrox-10k-2027",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "town": "Torrox",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.7593,
+    -3.9525
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Granada",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-granada-2027",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "town": "",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "XIV Carrera Upacesur *",
+   "url": "https://atletismofaa.es/campeonatos/xiv-carrera-upacesur-2027",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "town": "Jerez de la Frontera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XL Media Maratón Costa de la Luz",
+   "url": "https://atletismofaa.es/campeonatos/xl-media-maraton-costa-de-la-luz-2027",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "town": "Chipiona",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7338,
+    -6.4322
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía de Trail sub18 a master (individual)",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-de-trail-sub18-a-master-individual-2027",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "town": "Grazalema",
+   "province": "Cádiz",
+   "sport": "Trail",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7602,
+    -5.3684
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "III Control Federativo Almería",
+   "url": "https://atletismofaa.es/campeonatos/iii-control-federativo-almeria-2027",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "town": "",
+   "province": "Almería",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "XIV Carrera Popular \"Antonio Fernández Ortiz\" de Abla",
+   "url": "https://atletismofaa.es/campeonatos/xiv-carrera-popular-antonio-fernandez-ortiz-de-abla-2027",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "town": "Abla",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.1422,
+    -2.7788
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-MARCHENA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-marchena-2027",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "town": "Marchena",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3275,
+    -5.4166
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía de 5.000m Sub18 y 10.000m Sub20 a Máster - Reunión Andaluza de Fondo (5.000m Sub20 en adelante)",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-de-5-000m-sub18-y-10-000m-sub20-a-master-reunion-andaluza-de-fondo-5-000m-sub20-en-adelante-2027",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "town": "Montilla",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.5855,
+    -4.639
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Granada",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-granada-2027",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "town": "",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-malaga-2027",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "XXVII Carrera Urbana de Antas",
+   "url": "https://atletismofaa.es/campeonatos/xxvii-carrera-urbana-de-antas-2027",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "town": "Antas",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.2452,
+    -1.9182
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IV Carrera Popular Cruz Roja Jerez *",
+   "url": "https://atletismofaa.es/campeonatos/iv-carrera-popular-cruz-roja-jerez-2027",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "town": "Jerez de la Frontera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Jaén",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-jaen-2027",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IX Carrera Urbana de Ciudad Jardín-Colegio Fundación Unicaja Sagrada Familia",
+   "url": "https://atletismofaa.es/campeonatos/ix-carrera-urbana-de-ciudad-jardin-colegio-fundacion-unicaja-sagrada-familia-2027",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "town": "Málaga",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Cádiz",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-cadiz-2027",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "town": "",
+   "province": "Cádiz",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-sevilla-2027",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-DOS HERMANAS",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-dos-hermanas-2027",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "town": "Dos Hermanas",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.2829,
+    -5.9264
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Mujer del Almanzora 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-mujer-del-almanzora-2027-2027",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "town": "Olula del Río",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.35,
+    -2.3
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Córdoba",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-cordoba-2027",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "town": "",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Huelva",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-huelva-2027",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "town": "",
+   "province": "Huelva",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IV Control Federativo Almería",
+   "url": "https://atletismofaa.es/campeonatos/iv-control-federativo-almeria-2027",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "town": "",
+   "province": "Almería",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VIAMED Media Maratón Ciudad de Chiclana",
+   "url": "https://atletismofaa.es/campeonatos/viamed-media-maraton-ciudad-de-chiclana-2027",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "town": "Chiclana de la Frontera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    36.4192,
+    -6.1494
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Infantil (Media Maratón Almería)",
+   "url": "https://atletismofaa.es/campeonatos/carrera-infantil-media-maraton-almeria-2027",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "town": "Almería",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.8381,
+    -2.4597
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Huelva",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-huelva-2027",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "town": "",
+   "province": "Huelva",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-malaga-2027",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Saludable Almería 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-saludable-almeria-2027-2027",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "town": "Almería",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.8381,
+    -2.4597
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XXVIII Medio Maratón Almería 2027",
+   "url": "https://atletismofaa.es/campeonatos/xxviii-medio-maraton-almeria-2027-2027",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "town": "Almería",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    36.8381,
+    -2.4597
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "43 Media Maratón Ciudad de Granada",
+   "url": "https://atletismofaa.es/campeonatos/43-media-maraton-ciudad-de-granada-2027",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "town": "Granada",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.178,
+    -3.603
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XV Carrera Popular Villa de Bédar",
+   "url": "https://atletismofaa.es/campeonatos/xv-carrera-popular-villa-de-bedar-2027",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "town": "Bédar",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.1939,
+    -1.9817
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-OSUNA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-osuna-2027",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "town": "Osuna",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.2365,
+    -5.1051
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Cerro Amate",
+   "url": "https://atletismofaa.es/campeonatos/carrera-cerro-amate-2027",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Absolutos 1ª División",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-absolutos-1-division-2027",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular de Enix",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-de-enix-2027",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "town": "Enix",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.8772,
+    -2.6022
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-malaga-2027",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "XIV Media Maratón CIudad de Vélez y Carrera 10k *",
+   "url": "https://atletismofaa.es/campeonatos/xiv-media-maraton-ciudad-de-velez-y-carrera-10k-2027",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "town": "Vélez-Málaga",
+   "province": "Málaga",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "Inscripciones abiertas",
+   "point": [
+    36.778,
+    -4.1523
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Absolutos 2ª División",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-absolutos-2-division-2027",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Cádiz",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-cadiz-2027",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "town": "",
+   "province": "Cádiz",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-sevilla-2027",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "town": "Carmona",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.4706,
+    -5.6474
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "CIRCUITO PROVINCIAL ATLETISMO DIPUTACIÓN SEVILLA-GRAN FINAL CONJUNTA",
+   "url": "https://atletismofaa.es/campeonatos/circuito-provincial-atletismo-diputacion-sevilla-gran-final-conjunta-2027",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Córdoba",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-cordoba-2027",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "town": "",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Jaén",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-jaen-2027",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Huelva",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-huelva-2027",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "town": "",
+   "province": "Huelva",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Granada",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-granada-2027",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "town": "",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "V Control Federativo Almería",
+   "url": "https://atletismofaa.es/campeonatos/v-control-federativo-almeria-2027",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "town": "",
+   "province": "Almería",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VII Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/vii-control-federativo-malaga-2027",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VII Control Federativo Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/vii-control-federativo-sevilla-2027",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "town": "",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "IX Edición 10k Huelva Puerta del Descubrimiento",
+   "url": "https://atletismofaa.es/campeonatos/ix-edicion-10k-huelva-puerta-del-descubrimiento-2027",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "town": "Huelva",
+   "province": "Huelva",
+   "sport": "Ruta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.262249999999995,
+    -6.94445
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Sur \"Coca-Cola\"",
+   "url": "https://atletismofaa.es/campeonatos/carrera-sur-coca-cola-2027",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "X Carrera de la Primavera *",
+   "url": "https://atletismofaa.es/campeonatos/x-carrera-de-la-primavera-2027",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "town": "Jerez de la Frontera",
+   "province": "Cádiz",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España Clubes División de Honor Liga Joma - Final Título Hombres",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-clubes-division-de-honor-liga-joma-final-titulo-hombres-2027",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Nacional",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España Clubes Primera División Liga Joma - Final Título Hombres",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-clubes-primera-division-liga-joma-final-titulo-hombres-2027",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Nacional",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular de Sorbas 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-de-sorbas-2027-2027",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "town": "Sorbas",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0984,
+    -2.1251
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Almería",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-almeria-2027",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "town": "",
+   "province": "Almería",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VIII Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/viii-control-federativo-malaga-2027",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España Clubes División de Honor Liga Iberdrola - Final Titulo Mujeres",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-clubes-division-de-honor-liga-iberdrola-final-titulo-mujeres-2027",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Nacional",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España Clubes Primera División Liga Iberdrola - Final Titulo Mujeres",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-clubes-primera-division-liga-iberdrola-final-titulo-mujeres-2027",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "town": "",
+   "province": "Jaén",
+   "sport": "Pista al aire libre",
+   "level": "Nacional",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Mitin Internacional Andalucía Challenger",
+   "url": "https://atletismofaa.es/campeonatos/mitin-internacional-andalucia-challenger-2027",
+   "start": "2027-06-09",
+   "end": "2027-06-09",
+   "town": "Granada",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.178,
+    -3.603
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Granada",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-granada-2027",
+   "start": "2027-06-12",
+   "end": "2027-06-12",
+   "town": "",
+   "province": "Granada",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "VI Control Federativo Córdoba",
+   "url": "https://atletismofaa.es/campeonatos/vi-control-federativo-cordoba-2027",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "town": "",
+   "province": "Córdoba",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular Villa de María",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-villa-de-maria-2027",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "town": "María",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.7102,
+    -2.1645
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XX Carrera Popular 10km Villa de Laujar",
+   "url": "https://atletismofaa.es/campeonatos/xx-carrera-popular-10km-villa-de-laujar-2027",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "town": "Laujar de Andarax",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.9952,
+    -2.8903
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "IX Control Federativo Málaga",
+   "url": "https://atletismofaa.es/campeonatos/ix-control-federativo-malaga-2027",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Pista al aire libre",
+   "level": "Control federativo",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular Villaricos 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-villaricos-2027-2027",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "town": "Villaricos",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.2491,
+    -1.7714
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular de Garrucha 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-de-garrucha-2027-2027",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "town": "Garrucha",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.1805,
+    -1.8232
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Popular de Macael 2027",
+   "url": "https://atletismofaa.es/campeonatos/carrera-popular-de-macael-2027-2027",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "town": "Macael",
+   "province": "Almería",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3319,
+    -2.303
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Nervión-San Pablo \"El Corte Inglés\"",
+   "url": "https://atletismofaa.es/campeonatos/carrera-nervion-san-pablo-el-corte-ingles-2027",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Carrera Casco Antiguo-Caixa Bank",
+   "url": "https://atletismofaa.es/campeonatos/carrera-casco-antiguo-caixa-bank-2027",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "XII Maratón de Granada",
+   "url": "https://atletismofaa.es/campeonatos/xii-maraton-de-granada-2027",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "town": "Granada",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.178,
+    -3.603
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía de Trail por Clubes Promoción, Absoluto y Máster",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-de-trail-por-clubes-promocion-absoluto-y-master-2027",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "town": "Nerja",
+   "province": "Málaga",
+   "sport": "Trail",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    36.7547,
+    -3.8724
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Sub16 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-sub16-short-track-2027",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía de Ultra Trail",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-de-ultra-trail-2027",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "town": "Doñana",
+   "province": "Sevilla",
+   "sport": "Pista al aire libre",
+   "level": "Autonómico",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "XLV Cross Internacional de Itálica",
+   "url": "https://atletismofaa.es/campeonatos/xlv-cross-internacional-de-italica-2027",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "town": "Santiponce",
+   "province": "Sevilla",
+   "sport": "Campo a través",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.4356,
+    -6.0425
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Asamblea General FAA",
+   "url": "https://atletismofaa.es/campeonatos/asamblea-general-faa-2027",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "town": "",
+   "province": "Málaga",
+   "sport": "Otros",
+   "level": "Autonómico",
+   "status": "",
+   "point": null
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Sub20 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-sub20-short-track-2027",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Sub12 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-sub12-short-track-2027",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Medio Maratón de Sevilla",
+   "url": "https://atletismofaa.es/campeonatos/medio-maraton-de-sevilla-2027",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "town": "Sevilla",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.3877,
+    -5.9772
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Sub14 Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-sub14-short-track-2027",
+   "start": "2027-12-04",
+   "end": "2027-12-04",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Absolutos 1ª División Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-absolutos-1-division-short-track-2027",
+   "start": "2027-12-11",
+   "end": "2027-12-11",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de Andalucía Clubes Absolutos 2ª División Short Track",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-andalucia-clubes-absolutos-2-division-short-track-2027",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Autonómico",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España 10km marcha Máster",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-10km-marcha-master-2027",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "town": "Guadix",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.2986,
+    -3.1368
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Campeonato de España de Marcha de Invierno de Promoción",
+   "url": "https://atletismofaa.es/campeonatos/campeonato-de-espana-de-marcha-de-invierno-de-promocion-2027",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "town": "Guadix",
+   "province": "Granada",
+   "sport": "Ruta",
+   "level": "Nacional",
+   "status": "",
+   "point": [
+    37.2986,
+    -3.1368
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "Control Federativo FAA Pruebas Combinadas Short Track 2028",
+   "url": "https://atletismofaa.es/campeonatos/control-federativo-faa-pruebas-combinadas-short-track-2028-2027",
+   "start": "2027-12-18",
+   "end": "2027-12-19",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "I Control Federativo FAA Short Track 2028",
+   "url": "https://atletismofaa.es/campeonatos/i-control-federativo-faa-short-track-2028-2027",
+   "start": "2027-12-18",
+   "end": "2027-12-18",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "48º Media Maratón Sevilla-Los Palacios",
+   "url": "https://atletismofaa.es/campeonatos/48-media-maraton-sevilla-los-palacios-2027",
+   "start": "2027-12-19",
+   "end": "2027-12-19",
+   "town": "Los Palacios y Villafranca",
+   "province": "Sevilla",
+   "sport": "Ruta",
+   "level": "Internacional",
+   "status": "",
+   "point": [
+    37.1618,
+    -5.9243
+   ]
+  },
+  {
+   "source": "FAA",
+   "title": "II Control FAA Short Track 2028",
+   "url": "https://atletismofaa.es/campeonatos/ii-control-faa-short-track-2028-2027",
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "town": "Antequera",
+   "province": "Málaga",
+   "sport": "Pista cubierta",
+   "level": "Control federativo",
+   "status": "",
+   "point": [
+    37.0192,
+    -4.5601
+   ]
+  }
+ ]
+}

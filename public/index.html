@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atletismo Map · Carreras en Andalucía</title>
+  <link rel="icon" href="logo.svg" />
+  <link rel="stylesheet" href="vendor/leaflet.css" />
+  <link rel="stylesheet" href="vendor/MarkerCluster.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
+  <header>
+    <img src="logo.svg" alt="" width="37" /><b>Atletismo<span>Map</span></b
+    ><small>Andalucía</small>
+    <button id="info" aria-label="Información" data-icon="info">
+      Información
+    </button>
+    <button id="share" data-icon="share">Compartir</button>
+  </header>
+  <main>
+    <aside>
+      <section>
+        <h1>Encuentra tu carrera</h1>
+        <form id="location" autocomplete="off">
+          <label data-icon="pin"
+            ><input
+              id="place"
+              type="search"
+              aria-label="Ciudad o código postal"
+              placeholder="Ciudad o código postal"
+              list="suggestions"
+              required
+          /></label>
+          <datalist id="suggestions"></datalist>
+          <button
+            type="button"
+            id="gps"
+            aria-label="Usar mi ubicación"
+            title="Usar mi ubicación"
+            data-icon="gps"
+          ></button>
+          <button id="find" aria-label="Buscar" data-icon="search"></button>
+        </form>
+        <div id="error" role="alert"></div>
+        <div class="row">
+          <label data-icon="radius"
+            ><select aria-label="Radio" id="radius">
+              <option value="">Sin límite</option>
+              <option>10 km</option>
+              <option>25 km</option>
+              <option>50 km</option>
+              <option>100 km</option>
+              <option>150 km</option>
+              <option>200 km</option>
+            </select></label
+          >
+          <label data-icon="date"
+            ><select aria-label="Fecha" id="period">
+              <option value="">Desde hoy</option>
+              <option value="week">Este fin de semana</option>
+              <option value="month">Este mes</option>
+              <option value="next">Próximo mes</option>
+              <option value="30">Próximos 30 días</option>
+              <option value="90">Próximos 90 días</option>
+              <option value="custom">Elegir fechas</option>
+            </select></label
+          >
+        </div>
+        <div id="dates" class="row" hidden>
+          <input aria-label="Desde" type="date" id="from" /><input
+            aria-label="Hasta"
+            type="date"
+            id="to"
+          />
+        </div>
+        <div class="row">
+          <label data-icon="run"
+            ><select id="sport" aria-label="Disciplina">
+              <option value="">Todas las disciplinas</option>
+            </select></label
+          >
+          <button id="advanced" aria-expanded="false" data-icon="filter">
+            Filtros
+          </button>
+        </div>
+        <div id="more" hidden>
+          <input
+            type="search"
+            id="query"
+            placeholder="Nombre de la prueba"
+            aria-label="Nombre de la prueba"
+          />
+          <div class="row">
+            <label
+              ><select aria-label="Provincia" id="province">
+                <option value="">Provincia</option>
+              </select></label
+            ><label
+              ><select aria-label="Nivel" id="level">
+                <option value="">Nivel</option>
+              </select></label
+            >
+          </div>
+          <div class="row">
+            <label
+              ><select id="distance" aria-label="Distancia mencionada">
+                <option value="">Distancia</option>
+                <option>5 km</option>
+                <option>10 km</option>
+                <option>Media maratón</option>
+              </select></label
+            >
+            <label
+              ><select id="category" aria-label="Categoría mencionada">
+                <option value="">Categoría</option>
+                <option>Popular</option>
+                <option>Infantil</option>
+                <option>Sub12</option>
+                <option>Sub14</option>
+                <option>Sub16</option>
+                <option>Sub18</option>
+                <option>Sub20</option>
+                <option>Sub23</option>
+                <option>Máster</option>
+              </select></label
+            >
+          </div>
+          <small
+            >Distancia y categoría buscan menciones en el título. Confirma los
+            requisitos en la web de la prueba.</small
+          >
+          <label class="check"
+            ><input type="checkbox" id="open" /> Solo inscripciones abiertas
+            según la FAA</label
+          >
+        </div>
+      </section>
+      <div id="context">
+        <span id="range" aria-live="polite"></span>
+        <button id="source" aria-haspopup="dialog">Datos de la FAA ⓘ</button>
+      </div>
+      <div id="summary">
+        <strong aria-live="polite" id="count">Cargando…</strong
+        ><button id="reset">Limpiar filtros</button>
+      </div>
+      <div id="results"></div>
+    </aside>
+    <div id="map" aria-label="Mapa de competiciones">
+      <button
+        id="fit"
+        data-icon="fit"
+        aria-label="Ajustar mapa"
+        title="Ajustar mapa"
+      ></button>
+      <div id="legend"><i></i>Una prueba <b>3</b> Varias pruebas</div>
+    </div>
+    <button id="switch" data-icon="list">Ver lista</button>
+  </main>
+  <dialog>
+    <h2>Atletismo Map</h2>
+    <p>
+      Este mapa independiente facilita la búsqueda de competiciones por
+      ubicación. Solo incluye pruebas publicadas en el
+      <a
+        href="https://atletismofaa.es/campeonatos"
+        target="_blank"
+        rel="noopener"
+        >calendario de la Federación Andaluza de Atletismo (FAA)</a
+      >. Si faltan datos o la ubicación es imprecisa, algunas pruebas pueden no
+      aparecer en el mapa.
+    </p>
+    <p>
+      El mapa no sustituye al calendario oficial y no permite inscribirse.
+      Consulta la ficha oficial de la prueba para confirmar la fecha, la salida
+      y los requisitos de inscripción.
+    </p>
+    <p id="updated"></p>
+    <p>
+      Las ubicaciones son aproximadas. El radio se mide en línea recta desde la
+      localidad, el código postal o tu ubicación. Las pruebas sin coordenadas
+      solo aparecen en la lista sin radio.
+    </p>
+    <p>
+      Localidades y códigos postales adaptados de
+      <a href="https://www.geonames.org/">GeoNames</a> (<a
+        href="https://creativecommons.org/licenses/by/4.0/"
+        >CC BY 4.0</a
+      >). Tu GPS se procesa en el navegador y no se comparte en el enlace.
+      OpenStreetMap recibe las solicitudes de la zona visible.
+    </p>
+    <form method="dialog"><button>Cerrar</button></form>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <script src="vendor/leaflet.js"></script>
+  <script src="vendor/leaflet.markercluster.js"></script>
+  <script type="module" src="app.js?v=2"></script>
+</html>
