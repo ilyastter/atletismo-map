@@ -81,3 +81,28 @@ test("date wins over proximity, ties use distance", () => {
     [near.start, far.start, later.start],
   );
 });
+
+test("one result on either disputed date, through either source", () => {
+  const race = {
+    ...event,
+    alternate: "2027-01-06",
+    precision: "town",
+    links: [
+      { source: "FAA", title: event.title },
+      { source: "Dorsalchip", title: "Carrera de Málaga" },
+    ],
+  };
+  const selected = search(
+    [race],
+    null,
+    { provider: "Dorsalchip", precision: "town", query: "malaga" },
+    ["2027-01-06", "2027-01-06"],
+  );
+  assert.equal(selected.length, 1);
+  assert.equal(selected[0].displayDate, "2027-01-06");
+  assert.equal(search([race], null, { ...filters, provider: "FAA" }).length, 1);
+  assert.equal(
+    search([race], null, { ...filters, precision: "venue" }).length,
+    0,
+  );
+});
