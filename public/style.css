@@ -539,7 +539,7 @@ dialog::backdrop {
     font-size: 16px;
   }
   .leaflet-popup-content {
-    max-height: 23dvh;
+    max-height: min(36dvh, 300px);
   }
 }
 #more small {
@@ -583,21 +583,62 @@ dialog::backdrop {
 .pin.confirmed,
 #legend i.confirmed,
 .accuracy.venue:before {
-  border-radius: 3px;
   background: #087960;
 }
-.accuracy.venue:before,
-#legend i.confirmed {
-  transform: rotate(45deg);
+#legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
-.pin.confirmed:after {
-  width: 11px;
-  height: 6px;
-  border-radius: 0;
-  background: transparent;
-  border: solid white;
-  border-width: 0 0 2px 2px;
-  transform: translateY(-1px) rotate(-45deg);
+#legend i:after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: white;
+  border-radius: 50%;
+}
+.popup .accuracy {
+  color: #98330e;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 9px;
+  background: #fff3ec;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+.popup .accuracy.venue {
+  color: #075d48;
+  background: #e6f7f1;
+}
+.popup .accuracy span {
+  display: block;
+  font-weight: 400;
+  margin-top: 3px;
+  color: #5f463e;
+}
+.popup:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.popup:first-child {
+  padding-top: 0;
+}
+.popup .meta {
+  flex-wrap: nowrap;
+}
+#activeFilters {
+  display: grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 11px;
+  color: white;
+  background: var(--ink);
+}
+#advanced:has(#activeFilters:not([hidden])) {
+  padding: 0 10px;
+  gap: 6px;
 }
 .sources {
   display: flex;
@@ -609,7 +650,7 @@ dialog::backdrop {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 5px 7px;
+  padding: 7px 9px;
   margin: 0;
   background: #f2f6fa;
   color: #24547d;
@@ -634,4 +675,25 @@ dialog::backdrop {
 #legend {
   max-width: calc(100% - 40px);
   flex-wrap: wrap;
+}
+
+/* Keep map controls clear of the close button on narrow screens. */
+@media (max-width: 760px) {
+  #map:has(.leaflet-popup) .leaflet-control-zoom,
+  #map:has(.leaflet-popup) #fit {
+    visibility: hidden;
+  }
+  #map .leaflet-popup-close-button {
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 22px;
+  }
+  .leaflet-popup-content {
+    margin-top: 28px;
+    max-height: min(36dvh, 300px, max(94px, 100cqh - 165px));
+  }
+  #map {
+    container-type: size;
+  }
 }

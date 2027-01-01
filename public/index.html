@@ -6,7 +6,7 @@
   <link rel="icon" href="logo.svg" />
   <link rel="stylesheet" href="vendor/leaflet.css" />
   <link rel="stylesheet" href="vendor/MarkerCluster.css" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=5" />
   <header>
     <img src="logo.svg" alt="" width="37" /><b>Atletismo<span>Map</span></b
     ><small>Andalucía</small>
@@ -77,8 +77,13 @@
               <option value="">Todas las disciplinas</option>
             </select></label
           >
-          <button id="advanced" aria-expanded="false" data-icon="filter">
-            Filtros
+          <button
+            id="advanced"
+            aria-controls="more"
+            aria-expanded="false"
+            data-icon="filter"
+          >
+            Filtros <span id="activeFilters" hidden></span>
           </button>
         </div>
         <div id="more" hidden>
@@ -135,7 +140,7 @@
               ><select id="precision" aria-label="Ubicación">
                 <option value="">Ubicación</option>
                 <option value="venue">Recinto confirmado</option>
-                <option value="town">Localidad aprox.</option>
+                <option value="town">Ubicación aprox.</option>
                 <option value="pending">Sin ubicar</option>
               </select></label
             >
@@ -168,8 +173,9 @@
         title="Ajustar mapa"
       ></button>
       <div id="legend">
-        <i class="confirmed"></i>Recinto confirmado <i></i>Localidad aprox.
-        <b>3</b> Varias pruebas
+        <span><i class="confirmed"></i>Recinto confirmado</span>
+        <span><i></i>Ubicación aprox.</span>
+        <span><b>3</b> Varias pruebas</span>
       </div>
     </div>
     <button id="switch" data-icon="list">Ver lista</button>
@@ -201,13 +207,13 @@
     </p>
     <p id="updated"></p>
     <p>
-      El rombo verde indica el recinto confirmado, no la línea exacta de salida.
-      El círculo naranja indica el centro aproximado de la localidad. Los
-      números agrupan varias pruebas. Si las fechas difieren, mostramos primero
-      la de la FAA y la prueba aparece al buscar cualquiera de las dos fechas.
-      El radio se mide en línea recta desde la localidad, el código postal o tu
-      ubicación. Las pruebas sin coordenadas solo aparecen en la lista sin
-      radio.
+      El círculo verde indica el recinto confirmado, no la línea exacta de
+      salida. El círculo naranja indica el centro aproximado de la localidad.
+      Los números agrupan varias pruebas. Si las fechas difieren, mostramos
+      primero la de la FAA y la prueba aparece al buscar cualquiera de las dos
+      fechas. El radio se mide en línea recta desde la localidad, el código
+      postal o tu ubicación. Las pruebas sin coordenadas solo aparecen en la
+      lista sin radio.
     </p>
     <p>
       Centros municipales del
@@ -226,5 +232,5 @@
   <div id="toast" role="status" hidden></div>
   <script src="vendor/leaflet.js"></script>
   <script src="vendor/leaflet.markercluster.js"></script>
-  <script type="module" src="app.js?v=3"></script>
+  <script type="module" src="app.js?v=5"></script>
 </html>

@@ -164,7 +164,7 @@ function card(e, popup) {
     : "";
   const accuracy = {
     venue: "Recinto confirmado",
-    town: "Localidad aprox.",
+    town: "Ubicación aproximada",
     pending: "Sin ubicar",
   }[e.precision];
   const links = e.links
@@ -208,6 +208,9 @@ function card(e, popup) {
     e.precision +
     '">' +
     accuracy +
+    (popup && e.precision === "town"
+      ? "<span>El punto indica la localidad. Consulta la salida en la ficha oficial.</span>"
+      : "") +
     (e.venue ? " · " + esc(e.venue) : "") +
     "</div>" +
     '<div class="tags"><b data-type="' +
@@ -243,10 +246,10 @@ function card(e, popup) {
 }
 function showPopup(items) {
   L.popup({
-    maxWidth: 270,
+    maxWidth: Math.min(270, map.getSize().x - 64),
     minWidth: 190,
     autoPanPaddingTopLeft: [10, 15],
-    autoPanPaddingBottomRight: [35, 65],
+    autoPanPaddingBottomRight: mobile() ? [10, 78] : [35, 65],
   })
     .setLatLng(items[0].point)
     .setContent(items.map((e) => card(e, true)).join(""))
@@ -255,6 +258,11 @@ function showPopup(items) {
 function render() {
   const filters = Object.fromEntries(fields.map((k) => [k, $(k).value]));
   filters.open = $("open").checked;
+  const active = [...$("more").querySelectorAll("input,select")].filter((el) =>
+    el.type === "checkbox" ? el.checked : el.value,
+  ).length;
+  $("activeFilters").hidden = !active;
+  $("activeFilters").textContent = active;
   $("dates").hidden = filters.period !== "custom";
   $("error").textContent = "";
   const range = period(filters.period, filters.from, filters.to);
@@ -522,21 +530,15 @@ try {
   const params = new URLSearchParams(location.search);
   for (const k of fields) $(k).value = params.get(k) || "";
   $("open").checked = params.has("open");
-  advanced(
-    [
-      "province",
-      "level",
-      "distance",
-      "category",
-      "query",
-      "provider",
-      "precision",
-    ].some((k) => $(k).value) || $("open").checked,
-  );
+  // Keep the map visible when opening a shared search on a phone.
+  advanced(false);
   origin = matchPlace(params.get("place") || "") || null;
   $("place").value = origin?.label || "";
   if (!origin) $("radius").value = "";
   render();
+  if ($("query").value && shown.length === 1 && shown[0].point) {
+    showPopup(shown);
+  }
 } catch (e) {
   console.error(e);
   $("count").textContent = "Error al cargar";
