@@ -106,3 +106,31 @@ test("one result on either disputed date, through either source", () => {
     0,
   );
 });
+
+test("weekly snapshot changes registration at the Madrid deadline even for merged races", () => {
+  const race = {
+    ...event,
+    status: "Inscripciones abiertas",
+    links: [
+      { source: "FAA", title: event.title },
+      { source: "Dorsalchip", title: event.title, closesAt: "2027-01-03T14:00:00+01:00" },
+    ],
+  };
+  const find = (time, open) =>
+    search([race], null, { ...filters, open }, undefined, Date.parse(time));
+  assert.equal(find("2027-01-03T12:59:59Z", true).length, 1);
+  assert.equal(find("2027-01-03T13:00:00Z", true).length, 0);
+  assert.equal(find("2027-01-03T13:00:00Z", false)[0].status, "Inscripciones cerradas");
+  assert.equal(race.status, "Inscripciones abiertas");
+});
+
+test("future opening, early closure and legacy dates", () => {
+  const at = (status, times, iso) =>
+    search([{ ...event, status, links: [{ source: "Dorsalchip", title: event.title, ...times }] }],
+      null, filters, undefined, Date.parse(iso))[0].status;
+  const times = { opensAt: "2027-01-02T10:00:00+01:00", closesAt: "2027-01-03T14:00:00+01:00" };
+  assert.equal(at("Próximamente", times, "2027-01-02T08:59Z"), "Próximamente");
+  assert.equal(at("Próximamente", times, "2027-01-02T09:00Z"), "Inscripciones abiertas");
+  assert.equal(at("Inscripciones cerradas", times, "2027-01-02T11:00Z"), "Inscripciones cerradas");
+  assert.equal(at("Inscripciones abiertas", { deadline: "2027-01-02" }, "2027-01-02T23:00Z"), "Inscripciones cerradas");
+});

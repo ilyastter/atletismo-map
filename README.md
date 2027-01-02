@@ -22,7 +22,7 @@ El primer comando descarga el Excel del año en curso del [calendario FAA](https
 
 ## Publicación
 
-En GitHub Pages selecciona GitHub Actions como origen. El workflow publica public/ al recibir cambios en main, manualmente o cada día a las 06:17 UTC. Si la actualización o pruebas fallan, la última publicación permanece disponible. El workflow no hace commits. Vigila los errores y la posible desactivación de tareas programadas por inactividad. Para otros alojamientos estáticos sirve solo public/ y programa la actualización por separado.
+En GitHub Pages selecciona GitHub Actions como origen. El workflow consulta las fuentes y publica public/ los lunes a las 06:17 UTC y en ejecuciones manuales. Los cambios en main reutilizan el calendario de GitHub Pages salvo al migrar el formato de datos. El navegador aplica las fechas de apertura y cierre de Dorsalchip en horario peninsular incluso entre actualizaciones. Si solo hay fecha de cierre, incluye todo ese día. Una inscripción marcada como cerrada no se reabre por cálculo. Los cambios de plazo y de disponibilidad se conocerán en la próxima descarga. Si la actualización o pruebas fallan, la última publicación permanece disponible. El workflow no hace commits. Vigila los errores y la posible desactivación de tareas programadas por inactividad. Para otros alojamientos estáticos sirve solo public/ y programa la actualización por separado.
 
 ## Fuentes y precisión
 
